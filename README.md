@@ -42,3 +42,11 @@ The Power BI dashboard is available in this repository as "retail_sales_analysis
 Objective
 
 To transform raw retail data into meaningful business insights and support data-driven decision-making.
+
+## Dashboard Preview
+
+### 1. Sales Overview
+![Sales Overview](sales-overview.png)
+
+### 2. Business Insights & Recommendations
+![Business Insights](business-insights.png)
